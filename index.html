@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT NOTES MANAGER</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <div class="container">
+        <h1>STUDENT NOTES MANAGER</h1>
+        <button id="themeBtn">🌙 Dark Mode</button>
+        <div class="note-box">
+            <input type="text" id="noteTitle" placeholder="Note Title">
+            <textarea id="noteText" placeholder="Enter your notes here..."></textarea>
+            <button id="addNoteBtn">Add Notes</button>
+            <button id="clearNotesBtn">Clear All Notes</button>
+            <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="🔍 Search your notes..."
+>
+        </div>
+        <p id="notesCount">📚 Total Notes: 0</p>
+        <div id="notesContainer"></div>
+    </div>
+    <script src="script.js"></script>
+    
+
+</body>
+</html>

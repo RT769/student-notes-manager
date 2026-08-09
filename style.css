@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("https://static.vecteezy.com/system/resources/previews/039/257/958/non_2x/hand-writing-something-with-a-pen-on-a-checklist-note-paper-hand-drawn-style-illustration-vector.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container {
+    width:90%;
+    max-width: 700px;
+    margin:0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(238,123,123);
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-shadow: black 2px 2px 5px;
+}
+
+.note-box {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-family: arial, sans-serif;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border: 2px solid #555;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+
+    background: rgb(241,36,36);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+    background: rgb(255, 0, 0);
+}
+
+#notesContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.note{
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.note h2 {
+    font-size: 22px;
+    color: rgb(241,36,36);
+    margin-bottom: 10px;
+}
+.note p {
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.delete-btn {
+    padding: 9px 18px;
+    border: none;
+    font-size: 14px;
+    background: rgb(248, 247, 247);
+    color: rgb(245, 9, 9);
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.delete-btn:hover {
+    background: rgb(237, 146, 146);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+    h1 {
+        font-size: 30px;
+    }
+    .note-box {
+        padding: 18px;
+    }
+}
+.important-btn {
+    background: #f5b700;
+    margin-left: 8px;
+}
+
+.important-btn:hover {
+    background: #d99f00;
+}
+#clearNotesBtn {
+    background: #555;
+    margin-left: 10px;
+}
+
+#clearNotesBtn:hover {
+    background: #333;
+}
+#notesCount {
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 1px 2px 5px black;
+}
+#themeBtn {
+    display: block;
+    margin: 0 auto 25px;
+    background: #222;
+}
+
+.dark-mode {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+        url("background.jpg");
+}
+
+.dark-mode .note-box,
+.dark-mode .note {
+    background: rgba(30, 30, 30, 0.95);
+    color: white;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background: #222;
+    color: white;
+    border-color: #555;
+}
+
+.dark-mode .note h2 {
+    color: white;
+}
+
+.dark-mode .note p {
+    color: #ddd;
+}
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .note-box {
+        padding: 20px;
+    }
+
+    input,
+    textarea {
+        font-size: 15px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    #addNoteBtn,
+    #clearNotesBtn {
+        margin: 5px 0;
+    }
+
+    #clearNotesBtn {
+        margin-left: 5px;
+    }
+
+    .note {
+        padding: 18px;
+    }
+
+    .note h2 {
+        font-size: 20px;
+    }
+
+    .note p {
+        font-size: 15px;
+    }
+
+    .edit-btn,
+    .delete-btn,
+    .important-btn {
+        margin: 4px 2px;
+    }
+}
